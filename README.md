@@ -96,3 +96,7 @@ of those whole paths. Details are in [docs/RESULTS.md](docs/RESULTS.md).
 | `checks/` | comparison with other kinds of model, ngspice against EM, arm length study, figure |
 | `docs/extraction/` | how R, L, G and C come out of the S-parameters, with a worked example |
 | `tests/` | `pip install -e .[test] && pytest` |
+
+## Licence
+
+Apache License 2.0, see [LICENSE](LICENSE). [NOTICE](NOTICE) lists the outside sources: the IHP open PDK and the tools used.

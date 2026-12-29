@@ -1,0 +1,11 @@
+rlgc-interconnect
+
+The model, the EM data in data/, the EM runner in em/ and the demo were made for this repository. Other people's work it
+refers to:
+
+- IHP Open Source PDK, SG13G2 (https://github.com/IHP-GmbH/IHP-Open-PDK), Apache License 2.0. The layer heights, thicknesses
+  and conductivities in em/sg13g2.json describe this process. They were read from the stackup file SG13G2_nosub.xml of
+  gds2palace, and the metal layers and oxide agree with sg13g2_typ.itf of the PDK (Copyright 2025 IHP PDK Authors). The
+  demo needs the PDK's models and symbols; none are copied here.
+- gds2palace (https://github.com/VolkerMuehlhaus/gds2palace_ihp_sg13g2), GPL-3.0-or-later. No code or files of it are included.
+- AWS Palace, ngspice and xschem are run as separate programs and are not included.

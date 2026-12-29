@@ -2,6 +2,7 @@
 
 Give it S-parameters of a few lines, corners and junctions in a CSV file, from any EM tool. It fits an RLGC model that
 predicts other widths and lengths, and puts the predicted interconnect into your SPICE netlist or xschem schematic.
+[docs/extraction](docs/extraction/README.md) shows the expressions behind it on one worked example.
 A trained model for IHP SG13G2 (TopMetal2 down to Metal3, 1 to 120 GHz) and its EM data are included.
 
 ## Install
@@ -93,4 +94,5 @@ of those whole paths. Details are in [docs/RESULTS.md](docs/RESULTS.md).
 | `examples/ihp_sg13g2/` | the demo |
 | `em/` | the EM runner (AWS Palace); `gemmt_shim.c` is optional and makes the solver faster |
 | `checks/` | comparison with other kinds of model, ngspice against EM, arm length study, figure |
+| `docs/extraction/` | how R, L, G and C come out of the S-parameters, with a worked example |
 | `tests/` | `pip install -e .[test] && pytest` |

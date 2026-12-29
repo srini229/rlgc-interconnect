@@ -24,3 +24,7 @@ def test_rlgc_table_gives_the_same_netlist(tmp_path):
 def test_piece_list(tmp_path):
     (tmp_path/'p.csv').write_text('kind,layer,width_um,length_um,stub_um,name\nline,TopMetal2,4,100,,w1\nT,TopMetal2,4,,,tee\nL,Metal3,2,30,,\n'); o = tmp_path/'w.sp'
     spice.main([ROOT+'/models/sg13g2.json', '--pieces', str(tmp_path/'p.csv'), '-o', str(o)]); assert [l.split()[1] for l in o.read_text().split('\n') if l.startswith('.subckt')] == ['w1', 'tee', 'L_Metal3_w2_l30']
+
+def test_worked_example_prints_the_documented_numbers():
+    d = ROOT+'/docs/extraction/'; o = subprocess.run([sys.executable, d+'example.py'], capture_output=True, text=True); assert o.returncode == 0, o.stderr
+    for x in ('0.93641+0.00218j', '3984.3j', 'L = 0.5041 pH', 'R = 8.97 mohm/um   L = 0.4084 pH', 'largest |dS| 0.0006', 'L = -0.263 pH', 'C = 1.435 fF'): assert x in o.stdout, x

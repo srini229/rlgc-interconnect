@@ -1,0 +1,81 @@
+{
+ "source": "SG13G2_nosub.xml",
+ "ground": "Metal1",
+ "metals": {
+  "Activ": {
+   "zmin": 0.0,
+   "zmax": 0.4,
+   "sigma": 357141.0
+  },
+  "Metal1": {
+   "zmin": 1.04,
+   "zmax": 1.46,
+   "sigma": 21640000.0
+  },
+  "Metal2": {
+   "zmin": 2.0,
+   "zmax": 2.49,
+   "sigma": 23190000.0
+  },
+  "Metal3": {
+   "zmin": 3.03,
+   "zmax": 3.52,
+   "sigma": 23190000.0
+  },
+  "Metal4": {
+   "zmin": 4.06,
+   "zmax": 4.55,
+   "sigma": 23190000.0
+  },
+  "Metal5": {
+   "zmin": 5.09,
+   "zmax": 5.58,
+   "sigma": 23190000.0
+  },
+  "TopMetal1": {
+   "zmin": 6.4303,
+   "zmax": 8.4303,
+   "sigma": 27800000.0
+  },
+  "TopMetal2": {
+   "zmin": 11.2303,
+   "zmax": 14.2303,
+   "sigma": 30300000.0
+  },
+  "MIM": {
+   "zmin": 5.6043,
+   "zmax": 5.754,
+   "sigma": 500000.0
+  }
+ },
+ "dielectrics": [
+  {
+   "name": "Spacing",
+   "zmin": -2.0,
+   "zmax": 0.0,
+   "eps": 4.1,
+   "tand": 0.0
+  },
+  {
+   "name": "SiO2",
+   "zmin": 0.0,
+   "zmax": 15.7303,
+   "eps": 4.1,
+   "tand": 0.0
+  },
+  {
+   "name": "Passive",
+   "zmin": 15.7303,
+   "zmax": 16.1303,
+   "eps": 6.6,
+   "tand": 0.0
+  },
+  {
+   "name": "AIR",
+   "zmin": 16.1303,
+   "zmax": 316.1303,
+   "eps": 1.0,
+   "tand": 0.0
+  }
+ ]
+}

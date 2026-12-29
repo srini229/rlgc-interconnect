@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rlgc-interconnect"
+version = "0.1.0"
+description = "RLGC model of on-chip interconnect, trained on S-parameters in CSV files, with SPICE netlist annotation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas"]
+
+[project.optional-dependencies]
+checks = ["scikit-learn", "matplotlib"]
+em = ["palace-solver"]
+test = ["pytest"]
+
+[project.scripts]
+rlgc = "rlgc.__main__:main"
+
+[tool.setuptools]
+packages = ["rlgc"]
+
+[tool.setuptools.package-data]
+rlgc = ["xschem/*.sym"]

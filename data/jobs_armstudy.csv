@@ -1,0 +1,11 @@
+kind,layer,width_um,length_um,set,freqs_GHz
+T,TopMetal2,8,5,study,100
+T,TopMetal2,8,10,study,100
+T,TopMetal2,8,20,study,100
+T,TopMetal2,8,40,study,100
+T,TopMetal2,8,100,study,100
+T,Metal3,4,5,study,100
+T,Metal3,4,10,study,100
+T,Metal3,4,20,study,100
+T,Metal3,4,40,study,100
+T,Metal3,4,100,study,100

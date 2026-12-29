@@ -1,0 +1,23 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=interconnect
+format="@spiceprefix@name @pinlist @gnd rlgc_line layer=@layer w=@w l=@l bends=@bends arm=@arm"
+template="name=W1
+layer=TopMetal2
+w=4
+l=100
+bends=0
+arm=default
+gnd=0
+spiceprefix=X"}
+V {}
+S {}
+E {}
+L 4 -40 0 -30 0 {}
+L 4 30 0 40 0 {}
+P 4 5 -30 -5 30 -5 30 5 -30 5 -30 -5 {fill=true}
+B 5 -42.5 -2.5 -37.5 2.5 {name=p1 dir=inout pinnumber=1}
+B 5 37.5 -2.5 42.5 2.5 {name=p2 dir=inout pinnumber=2}
+T {@name} -30 -22.5 0 0 0.2 0.2 {layer=4}
+T {@layer} -30 7.5 0 0 0.2 0.2 {layer=13}
+T {w=@w l=@l um} -30 20 0 0 0.2 0.2 {layer=13}

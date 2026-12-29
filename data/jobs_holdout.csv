@@ -1,0 +1,16 @@
+kind,layer,width_um,length_um,set
+line,TopMetal2,12,110,test
+line,TopMetal2,3,230,test
+line,TopMetal2,8,35,test
+line,TopMetal2,6,12,test
+line,TopMetal1,12,40,test
+line,TopMetal1,5,200,test
+line,TopMetal1,4,10,test
+line,Metal5,3,90,test
+line,Metal5,6,250,test
+line,Metal5,1.5,30,test
+line,Metal4,3,180,test
+line,Metal4,6,45,test
+line,Metal3,1.5,120,test
+line,Metal3,6,270,test
+line,Metal3,3,15,test

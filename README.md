@@ -97,6 +97,8 @@ of those whole paths. Details are in [docs/RESULTS.md](docs/RESULTS.md).
 | `docs/extraction/` | how R, L, G and C come out of the S-parameters, with a worked example |
 | `tests/` | `pip install -e .[test] && pytest` |
 
-## Licence
+## Author and licence
 
-Apache License 2.0, see [LICENSE](LICENSE). [NOTICE](NOTICE) lists the outside sources: the IHP open PDK and the tools used.
+S. Ramprasath, Department of Electrical Engineering, Indian Institute of Technology Madras.
+
+Copyright 2026 Indian Institute of Technology Madras. Apache License 2.0, see [LICENSE](LICENSE). [NOTICE](NOTICE) lists the outside sources: the IHP open PDK and the tools used.

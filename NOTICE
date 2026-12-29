@@ -1,4 +1,6 @@
 rlgc-interconnect
+Copyright 2026 Indian Institute of Technology Madras
+Author: S. Ramprasath
 
 The model, the EM data in data/, the EM runner in em/ and the demo were made for this repository. Other people's work it
 refers to:
